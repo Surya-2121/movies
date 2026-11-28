@@ -1,8 +1,8 @@
 {
-  "fetchedAt": "2026-11-28T02:30:47.972156+00:00",
+  "fetchedAt": "2026-11-28T16:42:10.183130+00:00",
   "movie": "ene-repeat",
-  "totalCities": 6,
-  "totalShows": 8,
+  "totalCities": 5,
+  "totalShows": 7,
   "cities": {
     "berlin": [
       {
@@ -52,15 +52,6 @@
         "kino": "Kino 05",
         "lang": "engl. UT - Telugu",
         "href": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1391/HO00001793/51806"
-      }
-    ],
-    "offenbach": [
-      {
-        "date": "2026-11-28",
-        "time": "11:30",
-        "kino": "Kino 07",
-        "lang": "engl. UT - Telugu",
-        "href": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1631/HO00001793/30053"
       }
     ],
     "stuttgart-si-centrum": [
