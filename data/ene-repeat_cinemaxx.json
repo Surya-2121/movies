@@ -1,17 +1,10 @@
 {
-  "fetchedAt": "2026-11-29T16:46:34.313375+00:00",
+  "fetchedAt": "2026-11-30T01:51:44.122020+00:00",
   "movie": "ene-repeat",
-  "totalCities": 3,
-  "totalShows": 5,
+  "totalCities": 2,
+  "totalShows": 3,
   "cities": {
     "berlin": [
-      {
-        "date": "2026-11-29",
-        "time": "19:30",
-        "kino": "Kino 18",
-        "lang": "engl. UT - Telugu",
-        "href": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1107/HO00001793/98181"
-      },
       {
         "date": "2026-11-30",
         "time": "22:30",
@@ -34,15 +27,6 @@
         "kino": "Kino 05",
         "lang": "engl. UT - Telugu",
         "href": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1431/HO00001793/73321"
-      }
-    ],
-    "hannover": [
-      {
-        "date": "2026-11-29",
-        "time": "22:20",
-        "kino": "Kino 06",
-        "lang": "engl. UT - Telugu",
-        "href": "https://www.cinemaxx.de/buchtickets/zusammenfassung/1304/HO00001793/46186"
       }
     ]
   }
