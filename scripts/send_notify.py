@@ -49,8 +49,6 @@ MOVIE_NAMES = {
     'maa-inti-bangaaram': 'Maa Inti Bangaaram',
     'vishwanath-and-sons': 'Vishwanath & Sons',
     'irumudi': 'Irumudi',
-    'ene-repeat': 'ENE Repeat',
-    'aakasamlo-oka-tara': 'Aakasamlo Oka Tara',
     'varanasi': 'Varanasi',
     'vishwambhara': 'Vishwambhara',
     'ustaad': 'Ustaad Bhagat Singh',
