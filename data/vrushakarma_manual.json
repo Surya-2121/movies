@@ -56,6 +56,14 @@
       "time": "12:15",
       "subtitle": "Telugu (OmeU)",
       "bookingUrl": "https://schwaebisch-gmuend.traumpalast.de/index.php/PID/7217/TICKET/7345666.html"
+    },
+    {
+      "city": "Frankfurt",
+      "cinema": "Filmpalast Hofheim",
+      "date": "2026-12-12",
+      "time": "16:45",
+      "subtitle": "Telugu (OmeU, Kino 1)",
+      "bookingUrl": "https://kinotickets.express/hofheim-filmpalast/booking/16415"
     }
   ]
 }
