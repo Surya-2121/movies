@@ -44,6 +44,7 @@ FIREBASE_KEY = os.environ.get('FIREBASE_KEY', 'firebase-key.json')
 FIREBASE_DB_URL = 'https://gtm-counter-default-rtdb.europe-west1.firebasedatabase.app'
 
 MOVIE_NAMES = {
+    'vrushakarma': 'Vrushakarma',
     'spirit': 'Spirit',
     'peddi': 'Peddi',
     'maa-inti-bangaaram': 'Maa Inti Bangaaram',

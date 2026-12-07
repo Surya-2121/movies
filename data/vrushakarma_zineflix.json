@@ -1,0 +1,25 @@
+{
+  "fetchedAt": "2026-12-07T17:47:04.320777+00:00",
+  "movie": "vrushakarma",
+  "totalCinemas": 3,
+  "cinemas": [
+    {
+      "city": "Frankfurt",
+      "cinema": "FILMPALAST HOFHEIM FRANKFURT",
+      "bookingUrl": "https://www.filmpalast-hofheim.de/de/specials/1823",
+      "zineflixId": 1146
+    },
+    {
+      "city": "Düsseldorf",
+      "cinema": "Atelier Düsseldorf",
+      "bookingUrl": "https://filmkunstkinos.de/filme/vrushakarma-2026/",
+      "zineflixId": 1147
+    },
+    {
+      "city": "Stuttgart",
+      "cinema": "Leonberg Schwäbisch Gmünd",
+      "bookingUrl": "https://schwaebisch-gmuend.traumpalast.de/index.php/FN/8917/PID/7230.html",
+      "zineflixId": 1148
+    }
+  ]
+}

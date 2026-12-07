@@ -29,6 +29,7 @@ applyTheme(localStorage.getItem('theme') || 'light');
 
 // Search
 const allMovies = [
+  { name: 'Vrushakarma', url: 'vrushakarma-movie.html', cast: 'Naga Chaitanya, Meenakshi Chaudhary, Jayaram, Sparsh Shrivastava', status: 'Now Showing' },
   { name: 'Ustaad Bhagat Singh', url: 'ustaad-movie.html', cast: 'Pawan Kalyan, Sreeleela, Raashii Khanna', status: 'Ended' },
   { name: 'Peddi', url: 'peddi-movie.html', cast: 'Ram Charan, Janhvi Kapoor', status: 'Now Showing' },
   { name: 'Maa Inti Bangaaram', url: 'maa-inti-bangaaram-movie.html', cast: 'Samantha Ruth Prabhu, Gulshan Devaiah, Gautami', status: 'Now Showing' },

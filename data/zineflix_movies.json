@@ -57,6 +57,14 @@
       "genre": "Sci-Fi Drama",
       "language": "Telugu",
       "page": "aakasamlo-oka-tara-movie.html"
+    },
+    {
+      "slug": "vrushakarma",
+      "zineflixMovieId": 90,
+      "title": "Vrushakarma",
+      "genre": "Supernatural Mystery Thriller",
+      "language": "Telugu",
+      "page": "vrushakarma-movie.html"
     }
   ]
 }
