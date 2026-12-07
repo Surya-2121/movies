@@ -1,7 +1,7 @@
 {
-  "fetchedAt": "2026-12-07T17:47:04.320777+00:00",
+  "fetchedAt": "2026-12-07T18:33:43.046048+00:00",
   "movie": "vrushakarma",
-  "totalCinemas": 3,
+  "totalCinemas": 5,
   "cinemas": [
     {
       "city": "Frankfurt",
@@ -20,6 +20,18 @@
       "cinema": "Leonberg Schwäbisch Gmünd",
       "bookingUrl": "https://schwaebisch-gmuend.traumpalast.de/index.php/FN/8917/PID/7230.html",
       "zineflixId": 1148
+    },
+    {
+      "city": "HEIDELBERG",
+      "cinema": "Lux Heidelberg",
+      "bookingUrl": "https://ticket-cloud.de/Luxor-Heidelberg/Show/2472756/",
+      "zineflixId": 1149
+    },
+    {
+      "city": "Berlin",
+      "cinema": "Babylon Berlin",
+      "bookingUrl": "https://babylonberlin.eu/film/10922-indogerman-film-vrushakarma",
+      "zineflixId": 1150
     }
   ]
 }
