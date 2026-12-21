@@ -65,6 +65,13 @@
       "genre": "Supernatural Mystery Thriller",
       "language": "Telugu",
       "page": "vrushakarma-movie.html"
+    },
+    {
+      "slug": "dada",
+      "title": "Dada",
+      "genre": "Action Drama",
+      "language": "Telugu",
+      "page": "dada-movie.html"
     }
   ]
 }
