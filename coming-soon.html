@@ -89,6 +89,8 @@
       'aakasamlo-oka-tara': 'aakasamlo-oka-tara-movie.html',
       'vrushakarma': 'vrushakarma-movie.html',
       'dada': 'dada-movie.html',
+      'january-12-vidudala': 'january-12-vidudala-movie.html',
+      kaaka: 'kaaka-movie.html',
       dragon: 'dragon-movie.html',
       paradise: 'paradise-movie.html',
       vishwambhara: 'vishwambhara-movie.html',
@@ -103,6 +105,8 @@
     const hidden = new Set(['vishwambhara']);
     // Movies always shown, even when Firebase doesn't have them yet.
     const staticAdditions = [
+      ['january-12-vidudala', { name: 'January 12 Vidudala', poster: 'images/january-12-vidudala.webp', dates: 'Release: 12 January 2027' }],
+      ['kaaka', { name: 'Kaaka', poster: 'images/kaaka.webp', dates: 'Release: 13 January 2027' }],
       ['dragon', { name: 'Dragon', poster: 'images/dragon.jpg', dates: 'Release: 11 June 2027' }],
     ];
     const staticKeys = new Set(staticAdditions.map(([k]) => k));

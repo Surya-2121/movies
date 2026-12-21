@@ -72,6 +72,13 @@
       "genre": "Action Drama",
       "language": "Telugu",
       "page": "dada-movie.html"
+    },
+    {
+      "slug": "kaaka",
+      "title": "Kaaka",
+      "genre": "Action / Thriller",
+      "language": "Telugu",
+      "page": "kaaka-movie.html"
     }
   ]
 }

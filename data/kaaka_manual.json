@@ -1,0 +1,21 @@
+{
+  "_comment": "Verified Telugu shows only (checked on each cinema's own page).",
+  "shows": [
+    {
+      "city": "Munich",
+      "cinema": "Rosenhof Lichtspiele Moosburg",
+      "date": "2027-01-13",
+      "time": "19:30",
+      "subtitle": "Telugu (OmeU, Kino 1)",
+      "bookingUrl": "https://www.rosenhof-lichtspiele.de/detail/133650/KAAKA%20-%20Telugu%20OmeU"
+    },
+    {
+      "city": "Munich",
+      "cinema": "Rosenhof Lichtspiele Moosburg",
+      "date": "2027-01-16",
+      "time": "13:00",
+      "subtitle": "Telugu (OmeU, Kino 2)",
+      "bookingUrl": "https://www.rosenhof-lichtspiele.de/detail/133650/KAAKA%20-%20Telugu%20OmeU"
+    }
+  ]
+}

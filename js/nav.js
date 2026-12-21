@@ -30,6 +30,8 @@ applyTheme(localStorage.getItem('theme') || 'light');
 // Search
 const allMovies = [
   { name: 'Dada', url: 'dada-movie.html', cast: 'Nandamuri Balakrishna, Manchu Manoj, Kajal Aggarwal', status: 'Now Showing' },
+  { name: 'January 12 Vidudala', url: 'january-12-vidudala-movie.html', cast: 'Venkatesh, Kalyan Ram, Keerthy Suresh, Krithi Shetty', status: 'Coming Soon' },
+  { name: 'Kaaka', url: 'kaaka-movie.html', cast: 'Chiranjeevi, Anaswara Rajan, Nivetha Pethuraj', status: 'Coming Soon' },
   { name: 'Ustaad Bhagat Singh', url: 'ustaad-movie.html', cast: 'Pawan Kalyan, Sreeleela, Raashii Khanna', status: 'Ended' },
   { name: 'Peddi', url: 'peddi-movie.html', cast: 'Ram Charan, Janhvi Kapoor', status: 'Now Showing' },
   { name: 'Maa Inti Bangaaram', url: 'maa-inti-bangaaram-movie.html', cast: 'Samantha Ruth Prabhu, Gulshan Devaiah, Gautami', status: 'Now Showing' },

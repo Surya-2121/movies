@@ -122,6 +122,24 @@
         <button class="hm-arrow hm-arrow-right" data-target="rowCS" data-dir="1" aria-label="Scroll right">&#8250;</button>
         <div class="hm-row" id="rowCS">
 
+          <a href="january-12-vidudala-movie.html" class="hm-card">
+            <div class="hm-card-poster">
+              <img src="images/january-12-vidudala.webp" alt="January 12 Vidudala">
+              <span class="hm-card-status is-cs">Coming Soon</span>
+            </div>
+            <div class="hm-card-title">January 12 Vidudala</div>
+            <div class="hm-card-genre">Family / Comedy</div>
+          </a>
+
+          <a href="kaaka-movie.html" class="hm-card">
+            <div class="hm-card-poster">
+              <img src="images/kaaka.webp" alt="Kaaka">
+              <span class="hm-card-status is-cs">Coming Soon</span>
+            </div>
+            <div class="hm-card-title">Kaaka</div>
+            <div class="hm-card-genre">Action / Thriller</div>
+          </a>
+
           <a href="varanasi-movie.html" class="hm-card">
             <div class="hm-card-poster">
               <img src="images/varanasi.jpg" alt="Varanasi">
@@ -208,13 +226,15 @@
     const snap = await get(ref(db, 'movies'));
     const data = snap.val();
     if (data) {
-      const legacyPages = { ustaad:'ustaad-movie.html', peddi:'peddi-movie.html', 'maa-inti-bangaaram':'maa-inti-bangaaram-movie.html', 'vishwanath-and-sons':'vishwanath-and-sons-movie.html', irumudi:'irumudi-movie.html', 'jailer-2':'jailer-2-movie.html', ranabaali:'ranabaali-movie.html', 'aadarsha-kutumbam':'aadarsha-kutumbam-movie.html', om:'om-movie.html', 'ene-repeat':'ene-repeat-movie.html', 'aakasamlo-oka-tara':'aakasamlo-oka-tara-movie.html', dragon:'dragon-movie.html', paradise:'paradise-movie.html', vishwambhara:'vishwambhara-movie.html', varanasi:'varanasi-movie.html', spirit:'spirit-movie.html', fauzi:'fauzi-movie.html', dacoit:'dacoit-movie.html', vrushakarma:'vrushakarma-movie.html', dada:'dada-movie.html' };
+      const legacyPages = { ustaad:'ustaad-movie.html', peddi:'peddi-movie.html', 'maa-inti-bangaaram':'maa-inti-bangaaram-movie.html', 'vishwanath-and-sons':'vishwanath-and-sons-movie.html', irumudi:'irumudi-movie.html', 'jailer-2':'jailer-2-movie.html', ranabaali:'ranabaali-movie.html', 'aadarsha-kutumbam':'aadarsha-kutumbam-movie.html', om:'om-movie.html', 'ene-repeat':'ene-repeat-movie.html', 'aakasamlo-oka-tara':'aakasamlo-oka-tara-movie.html', dragon:'dragon-movie.html', paradise:'paradise-movie.html', vishwambhara:'vishwambhara-movie.html', varanasi:'varanasi-movie.html', spirit:'spirit-movie.html', fauzi:'fauzi-movie.html', dacoit:'dacoit-movie.html', vrushakarma:'vrushakarma-movie.html', dada:'dada-movie.html', 'january-12-vidudala':'january-12-vidudala-movie.html', kaaka:'kaaka-movie.html' };
       const nowShowing = new Set(['peddi', 'maa-inti-bangaaram', 'vishwanath-and-sons', 'irumudi', 'dada']);
       const hidden = new Set(['vishwambhara']);
       // Movies always shown in the slider, even when Firebase doesn't have them yet.
       // Order here = visible order on the home page (Firebase entries not in this
       // list are appended after, preserving curated order at the top).
       const staticAdditions = [
+        ['january-12-vidudala', { name: 'January 12 Vidudala', poster: 'images/january-12-vidudala.webp', genre: 'Family / Comedy' }],
+        ['kaaka',     { name: 'Kaaka',        poster: 'images/kaaka.webp',   genre: 'Action / Thriller' }],
         ['varanasi',  { name: 'Varanasi',     poster: 'images/varanasi.jpg', genre: 'Action / Mythology' }],
         ['fauzi',     { name: 'Fauzi',        poster: 'images/fauzi.jpg',    genre: 'Action / War' }],
         ['spirit',    { name: 'Spirit',       poster: 'images/spirit.webp',  genre: 'Action / Drama' }],
@@ -245,6 +265,8 @@
   <script>
     const movies = [
       { name: 'Dada', url: 'dada-movie.html', cast: 'Nandamuri Balakrishna, Manchu Manoj, Kajal Aggarwal', status: 'Now Showing' },
+      { name: 'January 12 Vidudala', url: 'january-12-vidudala-movie.html', cast: 'Venkatesh, Kalyan Ram, Keerthy Suresh, Krithi Shetty', status: 'Coming Soon' },
+      { name: 'Kaaka', url: 'kaaka-movie.html', cast: 'Chiranjeevi, Anaswara Rajan, Nivetha Pethuraj', status: 'Coming Soon' },
       { name: 'Ustaad Bhagat Singh', url: 'ustaad-movie.html', cast: 'Pawan Kalyan, Sreeleela, Raashii Khanna', status: 'Ended' },
       { name: 'Peddi', url: 'peddi-movie.html', cast: 'Ram Charan, Janhvi Kapoor', status: 'Now Showing' },
       { name: 'Maa Inti Bangaaram', url: 'maa-inti-bangaaram-movie.html', cast: 'Samantha Ruth Prabhu, Gulshan Devaiah, Gautami', status: 'Now Showing' },
