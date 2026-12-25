@@ -46,7 +46,6 @@ FIREBASE_DB_URL = 'https://gtm-counter-default-rtdb.europe-west1.firebasedatabas
 MOVIE_NAMES = {
     'january-12-vidudala': 'January 12 Vidudala',
     'kaaka': 'Kaaka',
-    'dada': 'Dada',
     'spirit': 'Spirit',
     'peddi': 'Peddi',
     'maa-inti-bangaaram': 'Maa Inti Bangaaram',
